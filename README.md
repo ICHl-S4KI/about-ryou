@@ -10,7 +10,7 @@ ok im not going to bother trying to decorate this for now but you saw the descri
 
 5. u can come up to chat w me anytime just keep in mind that my first impression of you WILL influence how i act. i might be dry or i might not be dry, it's a big gamble lol
 
-6. if u have an issue with one of my friends, FUCKING TELL ME INSTEAD OF SENDING ME THE MOST VAGUEMAXXING MESSAGE EVER. don't just send me a message saying "hey your friends are very problematic lmao. watch your circle." like bro IT'S NOT THAT HARD TO TELL ME WHO THEY ARE OR WHAT THEY DID 😭😭😭😭
+6. if u have an issue with one of my friends, FUCKING TELL ME INSTEAD OF SENDING ME THE MOST VAGUEMAXXING MESSAGE EVER. don't just send me a message saying "hey your friend did [insert action) lmao. watch your circle." like bro IT'S NOT THAT HARD TO TELL ME WHO THEY ARE OR WHAT THEY DID 😭😭😭😭
 
 ^speaking from personal experience btw
 
