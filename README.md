@@ -2,7 +2,7 @@ ok im not going to bother trying to decorate this for now but you saw the descri
 
 1. my favorite color is blue, and my birthday is on october 22nd ^^ my main two fandoms at the moment are pjsk and danganronpa, and my favorite characters of all time from those two games are ichika and maki! and u can find me on pt in pjsk area almost 24/7 LMAO
 
-2. i am a nonsharing ichika gachikoi!! and no i am NOT toxic towards my doubles. before any of y'all start pushing stereotypes onto me 🙃
+2. i am a nonsharing ichika(pjsk) and maki(dr) gachikoi!! and no i am NOT toxic towards my doubles. before any of y'all start pushing stereotypes onto me 🙃
 
 3. i am a minor!!! adults int with extreme caution ok unless i already know u
 
